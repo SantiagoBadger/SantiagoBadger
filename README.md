@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey all, I'm SantiagoBadger ✨
 
-<!--
-**SantiagoBadger/SantiagoBadger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer. Code and coffee.
 
-Here are some ideas to get you started:
+> Hi! Experimenting with local LLMs | Data scientist | Rust & WebAssembly | sketching 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** C & Linux, Perl, JavaScript & Node.js, Python & PyTorch, C++, TypeScript & React
+
+### Currently
+
+- 🧪 Exploring automation
+- 🔨 Building a local-first app
+
+_Always happy to talk shop._
